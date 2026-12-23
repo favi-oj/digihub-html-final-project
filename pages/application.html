@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore the Faviodolor Portfolio Project educational project application form demonstrating accessible HTML form controls, project requirements and professional collaboration information.">
+    <title>Project Application | Faviodolor Portfolio</title>
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header id="#top">
+        <p>Faviodolor Portfolio</p>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li>
+                    <a href="../index.html">Home</a>
+                </li>
+                <li>
+                    <a href="../about.html">About Me</a>
+                </li>
+                <li>
+                    <a href="../services.html">My Services</a>
+                </li>
+                <li>
+                    <a href="../blog.html">My Blog</a>
+                </li>
+                <li>
+                    <a href="../contact.html">Contact Me</a>
+                </li>
+                <li>
+                    <a href="application.html" aria-current="page">Project Application</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <h1>Project Application</h1>
+
+        <p>
+            Welcome to the Faviodolor Portfolio Project Application page.
+        </p>
+
+        <p>
+            This page demonstrates how prospective clients and collaborators could provide information about web
+            development, DevOps and creative media projects.
+        </p>
+
+        <p>
+            A well-organized project application helps establish <strong>clear requirements, realistic expectations and
+                effective communication</strong>.
+        </p>
+
+        <section id="application-instructions">
+            <h2>Application Instructions</h2>
+
+            <ol>
+                <li>Review the available professional services.</li>
+                <li>Enter fictional applicant information.</li>
+                <li>Select your preferred project service.</li>
+                <li>Provide demonstration project requirements.</li>
+                <li>Review your information before submission.</li>
+            </ol>
+
+            <p>
+                Fields marked with an asterisk (*) are required.
+            </p>
+
+            <p>
+                <strong>Privacy Notice:</strong>
+                This is an educational demonstration form. Do not enter real personal information, passwords, financial
+                information or confidential project details.
+            </p>
+
+            <p>
+                <em>
+                    This form is not connected to an application processing backend.
+                </em>
+            </p>
+
+            <p>
+                <a href="../services.html">
+                    Review Available Professional Services
+                </a>
+            </p>
+
+            <p>
+                <a href="#project-application-form">
+                    Go to the Application Form
+                </a>
+            </p>
+        </section>
+
+        <figure>
+            <img src="../images/project-planning.jpg" alt="Open notebook, pen and laptop prepared for project planning"
+                width="280" height="187">
+
+            <figcaption>
+                Successful projects begin with clear requirements, communication and careful planning.
+            </figcaption>
+        </figure>
+
+        <section id="project-showcase">
+            <h2 id="application-video-heading">
+                Explore My Creative Portfolio
+            </h2>
+
+            <p id="application-video-description">
+                Before completing the demonstration application, explore my short portfolio showcase. English captions
+                are available.
+            </p>
+
+            <figure>
+                <video controls width="280" height="158" preload="none" poster="../images/portfolio-poster.jpg"
+                    playsinline aria-labelledby="application-video-heading"
+                    aria-describedby="application-video-description">
+
+                    <source src="../media/portfolio-showcase.mp4" type="video/mp4">
+
+                    <source src="../media/portfolio-showcase.webm" type="video/webm">
+
+                    <track src="../media/portfolio-captions.vtt" kind="captions" srclang="en" label="English" default>
+
+                    Your browser does not support HTML video.
+                    <a href="../media/portfolio-showcase.mp4">
+                        Open the portfolio showcase video.
+                    </a>
+                </video>
+
+                <figcaption>
+                    An introduction to Faviodolor Portfolio and my creative and technical interests.
+                </figcaption>
+            </figure>
+
+            <p>
+                <a href="../media/portfolio-showcase.mp4" download>
+                    Download the portfolio showcase video (MP4)
+                </a>
+            </p>
+
+            <p>
+                <a href="../services.html#portfolio-video-transcript">
+                    Read the portfolio showcase video transcript
+                </a>
+            </p>
+        </section>
+
+        <section id="project-application-form">
+            <h2>Project Application Form</h2>
+
+            <p>
+                Complete the following sections using fictional information for demonstration.
+            </p>
+
+            <form action="application.html#demo-complete" method="get" autocomplete="off">
+
+                <fieldset>
+                    <legend>Applicant Information</legend>
+
+                    <label for="full-name">
+                        Full Name (*):
+                    </label>
+
+                    <p id="full-name-help">
+                        Enter a fictional name containing between 2 and 80 characters.
+                    </p>
+
+                    <p>
+                        <input type="text" 
+                            id="full-name" 
+                            placeholder="Example Applicant"
+                            minlength="2" 
+                            maxlength="80" 
+                            aria-describedby="full-name-help" 
+                            autocomplete="off" 
+                            required
+                        >
+                    </p>
+
+                    <p>
+                        <label for="email">Email Address (*):</label>
+                    </p>
+
+                    <p id="email-help">
+                        Enter a fictional email address, such as applicant@example.com. Maximum 254 characters.
+                    </p>
+
+                    <p>
+                        <input type="email" id="email" placeholder="applicant@example.com" maxlength="254"
+                            aria-describedby="email-help" autocomplete="off" required>
+                    </p>
+
+                    <p>
+                        <label for="telephone">
+                            Telephone Number:
+                        </label>
+                    </p>
+
+                    <p id="telephone-help">
+                        Optional. Enter between 7 and 25 characters. Use digits, spaces, parentheses or hyphens, with an
+                        optional
+                        plus sign at the beginning. Example: +1 202-555-0147.
+                    </p>
+
+                    <p>
+                        <input type="tel" id="telephone" placeholder="+1 202-555-0147" minlength="7" maxlength="25"
+                            pattern="\+?[0-9][0-9 \(\)\-]{5,23}[0-9]"
+                            title="Use digits, spaces, parentheses or hyphens, with an optional leading plus sign."
+                            aria-describedby="telephone-help" autocomplete="off">
+                    </p>
+
+                    <p>
+                        <label for="organization">
+                            Company or Organization:
+                        </label>
+                    </p>
+
+                    <p id="organization-help">
+                        Optional. Enter a fictional organization name containing between 2 and 100 characters.
+                    </p>
+
+                    <p>
+                        <input type="text" id="organization" placeholder="Example Organization" minlength="2"
+                            maxlength="100" aria-describedby="organization-help" autocomplete="off">
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Project Information</legend>
+
+                    <p id="service-help">
+                        Select the professional service that best matches your fictional project requirements.
+                    </p>
+
+                    <p>
+                        <label for="service">
+                            Required Professional Service (*):
+                        </label>
+                        <br>
+
+                        <select id="service" aria-describedby="service-help" required>
+                            <option value="">
+                                -- Select a Service --
+                            </option>
+
+                            <optgroup label="Web Development">
+                                <option value="portfolio">
+                                    Personal Portfolio Website
+                                </option>
+
+                                <option value="business">
+                                    Small Business Website
+                                </option>
+
+                                <option value="accessibility">
+                                    Website Accessibility Improvement
+                                </option>
+
+                                <option value="validation">
+                                    Website Testing and Validation
+                                </option>
+                            </optgroup>
+
+                            <optgroup label="DevOps Collaboration">
+                                <option value="github">
+                                    Git and GitHub Collaboration
+                                </option>
+
+                                <option value="documentation">
+                                    Technical Documentation
+                                </option>
+
+                                <option value="devops-learning">
+                                    DevOps Learning Project
+                                </option>
+                            </optgroup>
+
+                            <optgroup label="Creative Media">
+                                <option value="photography">
+                                    Photography
+                                </option>
+
+                                <option value="videography">
+                                    Videography
+                                </option>
+
+                                <option value="editing">
+                                    Video Editing
+                                </option>
+
+                                <option value="content">
+                                    Digital Content Production
+                                </option>
+                            </optgroup>
+
+                            <option value="other">
+                                Other Professional Collaboration
+                            </option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="project-title">
+                            Project Title (*):
+                        </label>
+                    </p>
+
+                    <p id="project-title-help">
+                        Enter a fictional project title containing between 5 and 100 characters.
+                    </p>
+
+                    <p>
+                        <input type="text" id="project-title" placeholder="Example Portfolio Project" minlength="5"
+                            maxlength="100" aria-describedby="project-title-help" required>
+                    </p>
+
+                    <p>
+                        <label for="project-description">
+                            Project Description (*):
+                        </label>
+                    </p>
+
+                    <p id="project-description-help">
+                        Describe the fictional project's objectives, requirements and expected outcomes. Enter between
+                        30 and 1,000 characters. Do not include confidential information.
+                    </p>
+
+                    <p>
+                        <textarea id="project-description" rows="6" cols="30" minlength="30" maxlength="1000"
+                            aria-describedby="project-description-help" placeholder="Describe your fictional project."
+                            required>
+                        </textarea>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Project Budget and Timeline</legend>
+
+                    <p>
+                        <label for="budget">
+                            Estimated Project Budget (*):
+                        </label>
+                    </p>
+
+                    <p id="budget-help">
+                        Select the budget arrangement that best describes your fictional project.
+                    </p>
+
+                    <p>
+                        <select id="budget" aria-describedby="budget-help" required>
+
+                            <option value="">
+                                -- Select a Budget Option --
+                            </option>
+
+                            <option value="fixed">
+                                Fixed Project Budget
+                            </option>
+
+                            <option value="flexible">
+                                Flexible Project Budget
+                            </option>
+
+                            <option value="quotation">
+                                Professional Quotation Required
+                            </option>
+
+                            <option value="learning">
+                                Educational or Learning Collaboration
+                            </option>
+
+                            <option value="discussion">
+                                Budget to Be Discussed
+                            </option>
+                        </select>
+                    </p>
+
+
+                    <p>
+                        <label for="timeline">
+                            Preferred Project Timeline (*):
+                        </label>
+                    </p>
+
+                    <p id="timeline-help">
+                        Select a preferred delivery timeframe. Actual delivery schedules would be subject to discussion
+                        and agreement.
+                    </p>
+
+                    <p>
+                        <select id="timeline" aria-describedby="timeline-help" required>
+
+                            <option value="">
+                                -- Select a Timeline --
+                            </option>
+
+                            <option value="one-week">
+                                Within One Week
+                            </option>
+
+                            <option value="two-weeks">
+                                Within Two Weeks
+                            </option>
+
+                            <option value="one-month">
+                                Within One Month
+                            </option>
+
+                            <option value="flexible">
+                                Flexible Timeline
+                            </option>
+
+                            <option value="discussion">
+                                Timeline to Be Discussed
+                            </option>
+                        </select>
+                    </p>
+
+                    <p>
+                        Project budgets and delivery schedules are subject to discussion and agreement.
+                    </p>
+                </fieldset>
+
+
+
+                <fieldset aria-describedby="contact-method-help">
+                    <legend>Preferred Contact Method (*)</legend>
+
+                    <p id="contact-method-help">
+                        Select one preferred communication method. Only one option can be selected.
+                    </p>
+
+                    <p>
+                        <input type="radio" id="contact-email" name="contact-method" value="email" required>
+
+                        <label for="contact-email">Email</label>
+                    </p>
+
+                    <p>
+                        <input type="radio" id="contact-phone" name="contact-method" value="telephone" required>
+
+                        <label for="contact-phone">Telephone</label>
+                    </p>
+
+                    <p>
+                        <input type="radio" id="contact-online" name="contact-method" value="online-meeting" required>
+
+                        <label for="contact-online">
+                            Online Meeting
+                        </label>
+                    </p>
+                </fieldset>
+
+                <fieldset aria-describedby="requirements-help">
+                    <legend>Additional Project Requirements</legend>
+
+                    <p id="requirements-help">
+                        Optional. Select all applicable requirements. You may select multiple options or leave all
+                        unchecked.
+                    </p>
+
+                    <p>
+                        <input type="checkbox" id="requirement-accessibility" value="accessibility">
+
+                        <label for="requirement-accessibility">
+                            Website Accessibility
+                        </label>
+                    </p>
+
+                    <p>
+                        <input type="checkbox" id="requirement-documentation" value="documentation">
+
+                        <label for="requirement-documentation">
+                            Project Documentation
+                        </label>
+                    </p>
+
+                    <p>
+                        <input type="checkbox" id="requirement-github" value="github">
+
+                        <label for="requirement-github">
+                            GitHub Repository Setup
+                        </label>
+                    </p>
+
+                    <p>
+                        <input type="checkbox" id="requirement-deployment" value="deployment">
+
+                        <label for="requirement-deployment">
+                            Website Deployment
+                        </label>
+                    </p>
+
+                    <p>
+                        <input type="checkbox" id="requirement-media" value="media">
+
+                        <label for="requirement-media">
+                            Photography or Video Content
+                        </label>
+                    </p>
+
+                    <p>
+                        <input type="checkbox" id="requirement-support" value="support">
+
+                        <label for="requirement-support">
+                            Post-project Support
+                        </label>
+                    </p>
+                </fieldset>
+
+
+                <fieldset>
+                    <legend>Additional Information</legend>
+
+                    <p>
+                        <label for="additional-information">
+                            Additional Project Notes:
+                        </label>
+                    </p>
+
+                    <p id="additional-information-help">
+                        Optional. Enter any additional fictional project requirements or preferences. Maximum 500
+                        characters. Do not include confidential information.
+                    </p>
+
+                    <p>
+                        <textarea id="additional-information" rows="5" cols="30" maxlength="500"
+                            aria-describedby="additional-information-help"
+                            placeholder="Enter fictional project notes."></textarea>
+                    </p>
+                </fieldset>
+
+                <fieldset aria-describedby="consent-help">
+                    <legend>Declaration and Consent</legend>
+
+                    <p id="consent-help">
+                        Both acknowledgements must be selected before the demonstration form can be submitted.
+                    </p>
+
+                    <p>
+                        <input type="checkbox" id="demo-consent" value="acknowledged" required>
+
+                        <label for="demo-consent">
+                            I understand that this is an educational demonstration form and that no real project
+                            application will be processed. (*)
+                        </label>
+                    </p>
+
+                    <p>
+                        <input type="checkbox" id="privacy-confirmation" value="confirmed" required>
+
+                        <label for="privacy-confirmation">
+                            I confirm that I have used fictional information and have not entered confidential personal
+                            details. (*)
+                        </label>
+                    </p>
+
+                    <p>
+                        <a href="../contact.html#privacy">
+                            Review the Portfolio Privacy Information
+                        </a>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="submit">
+                        Submit Demonstration Application
+                    </button>
+                </p>
+
+                <p>
+                    Submission demonstrates native HTML form validation and navigation only. No real application will be
+                    processed.
+                </p>
+
+            </form>
+        </section>
+
+        <section id="demo-complete">
+            <h2>Demonstration Completion</h2>
+
+            <p>
+                If you reached this section by using the Submit Demonstration Application button, the browser has
+                completed the form's native submission process.
+            </p>
+
+            <p>
+                <strong>No real project application has been received or processed.</strong>
+            </p>
+
+            <p>
+                This section is always visible because the website uses HTML only and does not contain JavaScript or a
+                backend.
+            </p>
+
+            <p>
+                <a href="#project-application-form">
+                    Return to the Application Form
+                </a>
+            </p>
+        </section>
+
+        <section id="application-help">
+            <h2>Need More Information?</h2>
+
+            <p>
+                Explore the other portfolio pages to learn more about professional interests, available services and
+                collaboration opportunities.
+            </p>
+
+            <ul>
+                <li>
+                    <a href="../services.html">
+                        Review My Professional Services
+                    </a>
+                </li>
+
+                <li>
+                    <a href="../services.html#project-workflow">
+                        Explore My Project Workflow
+                    </a>
+                </li>
+
+                <li>
+                    <a href="../contact.html">
+                        Return to the Contact Me Page
+                    </a>
+                </li>
+
+                <li>
+                    <a href="../index.html">
+                        Return to the Portfolio Homepage
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Faviodolor Portfolio.</p>
+
+        <p>
+            Created as part of my DigiHub HTML Foundations final project.
+        </p>
+
+        <p>
+            <a href="#top"> Back to Top</a>
+        </p>
+    </footer>
+
+</body>
+
+</html>
