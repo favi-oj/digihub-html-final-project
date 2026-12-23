@@ -729,9 +729,14 @@ HTML validation and automated accessibility scores do not independently guarante
 
 ## Deployment
 
-GitHub Repository: Pending upload
+- GitHub Repository:
+  https://github.com/favi-oj/digihub-html-final-project
 
-Live Website: Pending GitHub Pages deployment
+- GitHub Pages Website:
+  https://favi-oj.github.io/digihub-html-final-project/
+
+- Public URL Validation:
+  Pending GitHub Pages deployment
 
 ## Acknowledgements
 
@@ -743,6 +748,9 @@ Faviodolor Portfolio
 
 ## Project Status
 
-Local development and testing completed.
-
-Prepared for GitHub repository upload and GitHub Pages deployment.
+- Local development completed.
+- Local HTML validation completed.
+- Accessibility and functionality testing completed.
+- Public GitHub repository created.
+- Project files and submission evidence uploaded.
+- GitHub Pages deployment pending.
