@@ -50,10 +50,20 @@ This includes applicable accessibility, navigation, form validation, multimedia 
 
 ## 7. Deployment Information
 
-- Public Repository: Pending
-- GitHub Pages Website: Pending
-- Public URL Validation: Pending
+- Public Repository:
+  https://github.com/favi-oj/digihub-html-final-project
+
+- GitHub Pages Website:
+  https://favi-oj.github.io/digihub-html-final-project/
+
+- [Production Deployment Report](DEPLOYMENT-REPORT.md)
+
+- [Live Browser Evidence](screenshots/deployment/live-browser/)
+
+- [Deployment Configuration](screenshots/deployment/configuration/)
 
 ## 8. Submission Readiness
 
-Record the actual final pre-upload review results and any outstanding issues or limitations.
+The project includes six HTML documents, image and multimedia assets, README documentation, local validation evidence and production testing documentation.
+
+The project is prepared for instructor assessment following final corrections and regression testing.

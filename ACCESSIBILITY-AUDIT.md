@@ -46,7 +46,14 @@ The audit references relevant WCAG 2.2 Level A and AA success criteria.
 
 ## Baseline Lighthouse Results
 
-Insert actual baseline results here.
+| Page | Desktop | Mobile |
+|---|---:|---:|
+| Home | 95 | 95 |
+| About Me | 96 | 96 |
+| Services | 96 | 96 |
+| Blog | 95 | 95 |
+| Contact Me | 95 | 95 |
+| Application | 96 | 96 |
 
 ## Accessibility Improvements
 
@@ -66,7 +73,14 @@ Document actual issues, user impact, corrections and retest results.
 
 ## Final Lighthouse Results
 
-Insert final desktop and mobile scores.
+| Page | Desktop | Mobile |
+|---|---:|---:|
+| Home | 95 | 95 |
+| About Me | 96 | 96 |
+| Services | 96 | 96 |
+| Blog | 95 | 95 |
+| Contact Me | 95 | 95 |
+| Application | 96 | 96 |
 
 ## HTML Validation
 

@@ -91,7 +91,9 @@ If no defects were identified, record that finding accurately.
 
 ## 9. HTML-Only Compliance
 
-Document the final inspection for CSS, JavaScript, inline styles and prohibited frameworks.
+Final source-code inspection confirmed that the six HTML documents contain no script elements, style elements, inline style attributes or linked CSS stylesheets.
+
+The project uses native HTML elements and browser-default presentation.
 
 ## 10. Validation Evidence
 
@@ -116,6 +118,8 @@ Public URL validation will be performed after GitHub Pages deployment.
 
 ## 13. Final Conclusion
 
-Record the actual number of validated documents, remaining errors, warnings and any outstanding limitations.
+All six local HTML validation screenshots display zero errors and zero warnings.
 
-Confirm whether the project is ready for final evidence preparation.
+The project demonstrates semantic HTML, multi-page navigation, accessible form labels, structured tables and multimedia.
+
+Any HTML changes made after the original validation require fresh validation and regression testing.
