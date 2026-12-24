@@ -729,14 +729,50 @@ HTML validation and automated accessibility scores do not independently guarante
 
 ## Deployment
 
-- GitHub Repository:
-  https://github.com/favi-oj/digihub-html-final-project
+## Live Website
 
-- GitHub Pages Website:
-  https://favi-oj.github.io/digihub-html-final-project/
+[Visit Faviodolor Portfolio](https://favi-oj.github.io/digihub-html-final-project/)
 
-- Public URL Validation:
-  Pending GitHub Pages deployment
+## Published Website Pages
+
+| Page | Live Website |
+|---|---|
+| Home | [Visit Home](https://favi-oj.github.io/digihub-html-final-project/) |
+| About Me | [Visit About](https://favi-oj.github.io/digihub-html-final-project/about.html) |
+| Services | [Visit Services](https://favi-oj.github.io/digihub-html-final-project/services.html) |
+| Blog | [Visit Blog](https://favi-oj.github.io/digihub-html-final-project/blog.html) |
+| Contact Me | [Visit Contact](https://favi-oj.github.io/digihub-html-final-project/contact.html) |
+| Application | [Visit Application](https://favi-oj.github.io/digihub-html-final-project/pages/application.html) |
+
+## GitHub Repository
+
+[View Source Code](https://github.com/favi-oj/digihub-html-final-project)
+
+## Deployment Information
+
+- Hosting platform: GitHub Pages
+- Deployment source: main branch
+- Deployment directory: / (root)
+- Website protocol: HTTPS
+- Website type: Static HTML5 website
+- Deployment status: Published
+
+## Production Quality Assurance
+
+Production testing was performed on the published GitHub Pages website.
+
+See the deployment report for actual navigation, resource, accessibility, form and online validation results.
+
+[Production Deployment Report](DEPLOYMENT-REPORT.md)
+
+## Project Status
+
+- Local development completed.
+- Public repository created.
+- GitHub Pages website published.
+- Production testing: [Actual status]
+- Online HTML validation: completed
+- Final assignment submission pending.
 
 ## Acknowledgements
 
@@ -745,12 +781,3 @@ This project was developed as part of the DigiHub HTML Foundations curriculum.
 ## Project Author
 
 Faviodolor Portfolio
-
-## Project Status
-
-- Local development completed.
-- Local HTML validation completed.
-- Accessibility and functionality testing completed.
-- Public GitHub repository created.
-- Project files and submission evidence uploaded.
-- GitHub Pages deployment pending.
