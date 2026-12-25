@@ -695,17 +695,17 @@ The project helped me understand that a website can be meaningful, functional an
 
 | Asset | Origin | Creator | Source | Licence or Permission |
 |---|---|---|---|---|
-| images/workspace.jpg | AI-generated | ChatGPT  | ChatGPT  | none  |
-| images/creative-workspace.jpg | AI-generated | ChatGPT  | ChatGPT  | none  |
-| images/web-development.png | AI-generated | ChatGPT  | ChatGPT  | none |
-| images/creative-media.jpg | AI-generated | ChatGPT  | ChatGPT | none |
-| images/devops-learning.jpg | AI-generated | ChatGPT | ChatGPT | none |
-| images/project-planning.jpg | AI-generated | ChatGPT | ChatGPT | none  |
-| images/portfolio-poster.jpg | AI-generated | ChatGPT | ChatGPT | none |
-| media/portfolio-showcase.mp4 | Original work | Adobe  | https://faviodolor.pixieset.com, https://github.com/favi-oj | none |
-| media/portfolio-showcase.webm | Original work | Faviodolor | media/portfolio-showcase.mp4 | none  |
-| media/technology-learning.mp3 | Original work | voice recording  | https://faviodolor.pixieset.com, https://github.com/favi-oj | none |
-| media/portfolio-captions.vtt | Original work | faviodolor  | Original work  | none |
+| images/workspace.jpg | AI-generated | ChatGPT  | ChatGPT  | Aplicable OpenAI usage terms  |
+| images/creative-workspace.jpg | AI-generated | ChatGPT  | ChatGPT  | Aplicable OpenAI usage terms  |
+| images/web-development.png | AI-generated | ChatGPT  | ChatGPT  | Aplicable OpenAI usage terms |
+| images/creative-media.jpg | AI-generated | ChatGPT  | ChatGPT | Aplicable OpenAI usage terms |
+| images/devops-learning.jpg | AI-generated | ChatGPT | ChatGPT | Aplicable OpenAI usage terms |
+| images/project-planning.jpg | AI-generated | ChatGPT | ChatGPT | Aplicable OpenAI usage terms  |
+| images/portfolio-poster.jpg | AI-generated | ChatGPT | ChatGPT | Aplicable OpenAI usage terms |
+| media/portfolio-showcase.mp4 | Original work | Faviodolor  | https://faviodolor.pixieset.com, https://github.com/favi-oj | none |
+| media/portfolio-showcase.webm | Original work | Faviodolor | media/portfolio-showcase.mp4 | original project  |
+| media/technology-learning.mp3 | Original work | voice recording  | https://faviodolor.pixieset.com, https://github.com/favi-oj | original project |
+| media/portfolio-captions.vtt | Original work | faviodolor  | Original work  | Original project captions  |
 
 ## Running the Website Locally
 
@@ -770,9 +770,11 @@ See the deployment report for actual navigation, resource, accessibility, form a
 - Local development completed.
 - Public repository created.
 - GitHub Pages website published.
-- Production testing: [Actual status]
+- Production testing: Completed through manual testing.
 - Online HTML validation: completed
-- Final assignment submission pending.
+- Supplementary HTML validation: Six FreeFormatter screenshots showing no errors.
+- Accessibility: Recorded Lighthouse scores of 95–96.
+- Final project status: Prepared for instructor assessment.
 
 ## Acknowledgements
 

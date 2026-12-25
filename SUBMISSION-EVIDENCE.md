@@ -44,9 +44,12 @@
 
 ## 6. Supplementary Evidence
 
-Supporting evidence is organized inside the screenshots directory.
+### Supplementary Validation and Accessibility Evidence
 
-This includes applicable accessibility, navigation, form validation, multimedia and HTML-only compliance evidence.
+- [FreeFormatter Validation](screenshots/freeformatter-validation/)
+- [Original W3C Validation](screenshots/final-validation/)
+- [Production Accessibility](screenshots/deployment/online-accessibility/)
+- [Deployment Report](DEPLOYMENT-REPORT.md)
 
 ## 7. Deployment Information
 

@@ -54,11 +54,14 @@ The objective of this validation is to verify that all six HTML documents confor
 
 Documents with zero errors and warnings: 6/6.
 
+
 ## 7. Validation Defect Register
 
-Document actual errors, warnings, root causes, corrections and retest results.
+| Finding | Correction | Status |
+|---|---|---|
+| Application header ID contained an unnecessary hash | Changed "#top" to "top" | Corrected |
 
-If no defects were identified, record that finding accurately.
+Supplementary FreeFormatter validation screenshots display no errors across all six HTML documents.
 
 ## 8. Regression Testing
 
@@ -112,9 +115,17 @@ The project uses native HTML elements and browser-default presentation.
 
 ## 12. Validation Limitations
 
-HTML validation checks document conformance. It does not independently establish complete accessibility, working external links, media licensing or assignment rubric compliance.
+HTML validation checks document structure and supported HTML conformance rules.
 
-Public URL validation will be performed after GitHub Pages deployment.
+It does not independently establish complete accessibility, media licensing or rubric compliance.
+
+FreeFormatter was used for supplementary validation because of difficulties accessing the W3C online validation service.
+
+The original W3C validation evidence is retained.
+
+- [FreeFormatter Evidence](screenshots/freeformatter-validation/)
+
+Acceptance of alternative validation evidence remains subject to instructor requirements.
 
 ## 13. Final Conclusion
 

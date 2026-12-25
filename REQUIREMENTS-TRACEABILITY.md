@@ -34,7 +34,16 @@ Document the verified HTML files, required folders and supporting files.
 
 ## 5. Prohibited Technology Inspection
 
-Insert the completed technology inspection results.
+## Technology Inspection Results
+
+Static source-code inspection confirmed:
+
+- Six HTML documents.
+- No script elements.
+- No style elements.
+- No inline style attributes.
+- No linked CSS stylesheets.
+- Native HTML document structure and controls.
 
 ## 6. HTML Document Foundation Review
 
@@ -106,18 +115,19 @@ Insert the completed technology inspection results.
 | R49 | Detailed link-testing report | LINK-TESTING.md | Report inspection | Enhancement | Pass |
 | R50 | Detailed accessibility audit | ACCESSIBILITY-AUDIT.md | Report inspection | Enhancement | Pass |
 
-## 8. Compulsory Requirements
+## 8. Compulsory Requirements Review
 
-Record the verification results for:
-
-- Working navigation
-- Correct same-folder paths
-- Correct child-folder paths
-- Correct parent-folder paths
-- Semantic HTML structure
-- Accessible form labels
-- Appropriate image alternatives
-- Final HTML validation evidence
+| Requirement | Inspection Result |
+|---|---|
+| Multi-page structure | Pass |
+| Shared navigation destinations | Pass |
+| Same-folder paths | Pass |
+| Child-folder paths | Pass |
+| Parent-folder paths | Pass |
+| Semantic HTML structure | Present |
+| Accessible form labels | Present |
+| Image alternative text | Present |
+| Final validation evidence | Present |
 
 ## 9. Accessibility Review
 
@@ -133,18 +143,30 @@ Document actual privacy checks, media ownership, attribution and licensing verif
 
 ## 12. Compliance Defect Register
 
-Insert actual defects, corrections and retest results.
+| Defect | Correction |
+|---|---|
+| Incorrect application header ID | Corrected |
+| Missing deployment report | Created |
+| Incomplete navigation matrix | Completed |
+| Missing supplementary validation files | Uploaded |
+| Missing Lighthouse evidence files | Uploaded |
 
 ## 13. Regression Testing
 
-Document the functionality retested after compliance corrections.
+Final static inspection confirmed that local HTML resource paths and fragment references resolve within the repository.
+
+All six supplementary FreeFormatter validation screenshots display no errors.
 
 ## 14. Outstanding Requirements
 
-Record requirements that remain pending, including final validation, submission evidence and publication.
+Instructor acceptance of supplementary FreeFormatter validation remains subject to assignment requirements.
+
+Final instructor assessment has not yet occurred.
 
 ## 15. Conclusion
 
-Summarize the actual compliance review results and remaining issues.
+The project demonstrates the major HTML Foundations requirements using native HTML5 elements.
 
-The requirement coverage assessment is not an official instructor grade.
+Supporting source code, testing evidence and quality assurance documentation are included in the repository.
+
+This requirements review is not an official instructor grade.

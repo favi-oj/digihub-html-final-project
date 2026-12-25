@@ -42,13 +42,44 @@ The following results were recorded during manual production testing.
 | Negative form tests | 10/10 |
 | Form privacy checks | 10/10 |
 
-## Online HTML Validation
 
-Record the actual published URL validation results for all six HTML documents.
+## HTML Validation
+
+Supplementary HTML source validation was conducted using FreeFormatter HTML Validator because of difficulties accessing the W3C online service.
+
+| Page | Errors | Result |
+|---|---:|---|
+| Home | 0 | Pass |
+| About Me | 0 | Pass |
+| Services | 0 | Pass |
+| Blog | 0 | Pass |
+| Contact Me | 0 | Pass |
+| Project Application | 0 | Pass |
+
+The original W3C validation evidence has been retained.
+
+- [FreeFormatter Evidence](screenshots/freeformatter-validation/)
+- [Original W3C Evidence](screenshots/final-validation/)
+
+The supplementary screenshots demonstrate source-code validation rather than independent live URL validation.
 
 ## Production Accessibility
 
-Record the actual desktop and mobile Lighthouse results for all six pages.
+| Page | Desktop-labelled | Mobile-labelled |
+|---|---:|---:|
+| Home | 95 | 95 |
+| About Me | 96 | 96 |
+| Services | 96 | 96 |
+| Blog | 95 | 95 |
+| Contact Me | 95 | 95 |
+| Project Application | 96 | 96 |
+| Average | 95.5 | 95.5 |
+
+The recorded Lighthouse results identify touch-target size or spacing as a remaining accessibility finding.
+
+The website retains its HTML-only implementation in accordance with the assignment restrictions.
+
+- [Lighthouse Evidence](screenshots/deployment/online-accessibility/)
 
 ## Deployment Evidence
 

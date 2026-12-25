@@ -57,7 +57,19 @@ The audit references relevant WCAG 2.2 Level A and AA success criteria.
 
 ## Accessibility Improvements
 
-Document the HTML accessibility improvements implemented during testing.
+The final HTML implementation includes:
+
+- Semantic document landmarks.
+- Logical heading hierarchies.
+- Six skip navigation links.
+- Descriptive image alternative text.
+- Explicit form labels.
+- Seven fieldsets with legends.
+- Native HTML form validation.
+- ARIA descriptions for form instructions.
+- Accessible table headers and captions.
+- Multimedia captions and transcripts.
+- Native keyboard-operable controls.
 
 ## Screen Reader Testing
 
@@ -65,11 +77,19 @@ Screen reader testing was conducted using NVDA and Windows Narrator. All page la
 
 ## Mobile and Viewport Testing
 
-Insert completed viewport testing matrix.
+Mobile browser screenshots and Lighthouse evidence are included in the repository.
+
+Detailed viewport-specific measurements should be interpreted alongside the recorded testing evidence.
 
 ## Accessibility Defect Log
 
-Document actual issues, user impact, corrections and retest results.
+| Finding | Status |
+|---|---|
+| Touch-target size or spacing | Remaining limitation |
+| Incorrect application header identifier | Corrected |
+| Missing fragment target | Corrected |
+
+The application header identifier was corrected from "#top" to "top".
 
 ## Final Lighthouse Results
 
@@ -84,14 +104,26 @@ Document actual issues, user impact, corrections and retest results.
 
 ## HTML Validation
 
-Record the final validation results for all six HTML documents.
+All six supplementary FreeFormatter validation screenshots display no errors.
+
+The original W3C validation evidence is retained.
+
 
 ## Accessibility Limitations
 
-Document any remaining limitations, including restrictions associated with the HTML-only assignment.
+The assignment prohibits CSS and JavaScript. The website therefore uses native browser styling.
+
+Lighthouse identifies touch-target size or spacing as a remaining accessibility concern.
+
+Automated accessibility testing does not establish complete WCAG conformance.
 
 Automated accessibility scores do not establish complete WCAG conformance.
 
+
 ## Conclusion
 
-Summarize the actual audit findings, completed corrections and remaining accessibility limitations.
+The project demonstrates semantic HTML, accessible navigation, labelled forms, structured data tables and multimedia accessibility features.
+
+The recorded Lighthouse accessibility scores range from 95 to 96, with an average of 95.5.
+
+Further accessibility improvements may be considered during subsequent CSS and frontend development modules.
